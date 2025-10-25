@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "totalItems": 3,
+    "scrapedAt": "2025-10-25T12:00:00.000Z",
+    "gameId": "730"
+  },
+  "items": [
+    {
+      "name": "AK-47 | Legion of Anubis (Field-Tested)",
+      "gameId": "730",
+      "itemTypeId": "Rifle",
+      "description": "Covert Rifle",
+      "imageUrl": "https://community.cloudflare.steamstatic.com/economy/image/fWFc82js0fmoRAP-qOIPu5THSWqfSmTELLqcUywGkijVjZYMUrsm1j-9xgEObwgfEh_nvjlWhNzZCveCDfIBj98xqodQ2CZknz56P7fiDzZ2TQXJVfdhX_o45gnqDSYn8fhlDN6yq-NXeQW5tNSVOuUlYYpJGcbZWPKBYA7-vB1s1KcPesSh_H7rjyi5OTsLXUDo_TwBzvfSsrWdPVxACfovf8NdjA/330fx248f",
+      "metadata": {
+        "hashName": "AK-47 | Legion of Anubis (Field-Tested)",
+        "sellListings": 1523,
+        "sellPrice": "$12.34",
+        "attributes": {
+          "wear": "Field-Tested",
+          "rarity": "Covert",
+          "rarityColor": "#eb4b4b",
+          "collection": "The Anubis Collection"
+        }
+      }
+    },
+    {
+      "name": "AWP | Chromatic Aberration (Minimal Wear)",
+      "gameId": "730",
+      "itemTypeId": "Sniper Rifle",
+      "description": "Classified Sniper Rifle",
+      "imageUrl": "https://community.cloudflare.steamstatic.com/economy/image/fWFc82js0fmoRAP-qOIPu5THSWqfSmTELLqcUywGkijVjZYMUrsm1j-9xgEObwgfEh_nvjlWhNzZCveCDfIBj98xqodQ2CZknz56P7fiDzRyTRDNF7RQXPA_9gzuGyY-18R6Goi7rOJTKVnmtYrGO7l4ZdwZHcHXDaPQNVqvuRhr0fJffJSJ-n--1S3rOT1aXhDv_GgEmvnUh-GbP1hACehtf5U0Y7c1/330fx248f",
+      "metadata": {
+        "hashName": "AWP | Chromatic Aberration (Minimal Wear)",
+        "sellListings": 892,
+        "sellPrice": "$45.67",
+        "attributes": {
+          "wear": "Minimal Wear",
+          "rarity": "Classified",
+          "rarityColor": "#d32ce6",
+          "collection": "The Revolution Collection"
+        }
+      }
+    },
+    {
+      "name": "M4A4 | Howl (Field-Tested)",
+      "gameId": "730",
+      "itemTypeId": "Rifle",
+      "description": "Contraband Rifle",
+      "imageUrl": "https://community.cloudflare.steamstatic.com/economy/image/fWFc82js0fmoRAP-qOIPu5THSWqfSmTELLqcUywGkijVjZYMUrsm1j-9xgEObwgfEh_nvjlWhNzZCveCDfIBj98xqodQ2CZknz5uP-fiDz9-TRSQVKpZXso77Qnmb2I-18pmUN6j9r0IeA_0soOQNrYuMthJGMDXU6aDMwn66BlugfMOeMSO8nzu1CTtaDhbD0br8m5QzPLVu7HWPFxACRo3f5cdjjg/330fx248f",
+      "metadata": {
+        "hashName": "M4A4 | Howl (Field-Tested)",
+        "sellListings": 45,
+        "sellPrice": "$2,456.78",
+        "attributes": {
+          "wear": "Field-Tested",
+          "rarity": "Contraband",
+          "rarityColor": "#e4ae39"
+        }
+      }
+    }
+  ]
+}
