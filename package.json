@@ -1,0 +1,33 @@
+{
+  "name": "steam-market-scraper",
+  "version": "1.0.0",
+  "description": "Steam Market scraper with BullMQ for parallel processing",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "worker": "node src/worker.js",
+    "dev": "node src/index.js",
+    "clean": "rm -rf data/*.json logs/*.log",
+    "status": "node scripts/check-status.js",
+    "clear-queue": "node scripts/clear-queue.js",
+    "retry-failed": "node scripts/retry-failed.js"
+  },
+  "keywords": [
+    "steam",
+    "scraper",
+    "bullmq",
+    "redis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.5",
+    "bullmq": "^5.1.5",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "ioredis": "^5.3.2",
+    "p-queue": "^8.0.1",
+    "winston": "^3.11.0"
+  }
+}
